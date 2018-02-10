@@ -1,4 +1,4 @@
-#2018
+# 2018
 ### 7 de Febrero de 2018
 En la reunión de hoy se han realizado las siguientes tareas:
 * Búsqueda y creación de los componentes en Kicad para el posterior diseño de la PCB.
